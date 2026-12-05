@@ -6,6 +6,7 @@ Học khóa **"Python – Cơ bản đến nâng cao"** của Dũng Lại Lập 
 - Lịch học: 20:00–20:50 thứ Hai, Tư, Sáu, Bảy; Chủ nhật 20:00–20:20 ôn tập
 - Bài học: nhóm Facebook của khóa → mục **Hướng dẫn**
 - Tiến độ chi tiết: [progress.md](progress.md)
+- Ứng dụng nhắc giờ học (mã nguồn, làm tiếp bằng Claude Code): [Krev1/lo-trinh-python-app](https://github.com/Krev1/lo-trinh-python-app) (repo riêng tư)
 
 ## Cách học mỗi buổi
 
